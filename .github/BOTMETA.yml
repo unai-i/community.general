@@ -1170,6 +1170,8 @@ files:
     maintainers: pascalheraud
   $modules/ovh_monthly_billing.py:
     maintainers: fraff
+  $modules/ovh_vps_info.py:
+    authors: unai-i
   $modules/pacemaker_cluster.py:
     maintainers: matbu munchtoast
   $modules/pacemaker_info.py:
